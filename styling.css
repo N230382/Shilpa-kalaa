@@ -592,3 +592,92 @@ html {
         height: 220px;
     }
 }
+
+.heritage-hero {
+    background-color: #FFF8EF;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.heritage-intro {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.heritage-label {
+    color: #A65B32;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.heritage-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    line-height: 1.25;
+    color: #702B0D;
+    margin-bottom: 25px;
+}
+
+.heritage-intro > p:last-child {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #62564D;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.heritage-animation {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 50px 8%;
+    background-color: #FFF8EF;
+}
+
+.animation-content {
+    max-width: 500px;
+}
+
+.animation-content h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #702B0D;
+    margin-bottom: 15px;
+}
+
+.animation-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.animation-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width: 600px) {
+    .heritage-animation {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .animation-content h2 {
+        font-size: 28px;
+    }
+}
+
+#music-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #702B0D;
+}

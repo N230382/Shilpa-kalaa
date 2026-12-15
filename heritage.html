@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Heritage | Shilpa Kalaa</title>
+    <link rel="stylesheet" href="styling.css">
+
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-thin-straight/css/uicons-thin-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+    <header class="header">
+
+        <div class="header-left">
+            <button id="menu-open" class="icon-button" aria-label="Open menu">
+                <i class="fi fi-sr-menu-burger"></i>
+            </button>
+        </div>
+
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
+                     alt="Shilpa Kalaa Logo">
+            </a>
+        </div>
+
+        <div class="header-right">
+
+            <button class="icon-button" aria-label="Search">
+                <i class="fi fi-rr-search"></i>
+            </button>
+
+            <button id="music-toggle" class="icon-button" aria-label="Pause music">
+                <i class="fi fi-rr-volume"></i>
+            </button>
+
+            <button class="icon-button" aria-label="Shopping cart">
+                <i class="fi fi-rr-shopping-cart"></i>
+            </button>
+
+            <button class="icon-button" aria-label="User account">
+                <i class="fi fi-rr-user" aria-hidden="true"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="side-menu" id="side-menu"
+         aria-label="Main navigation"
+         aria-hidden="true">
+
+        <div class="menu-header">
+            <h2>Explore Shilpa-Kalaa</h2>
+
+            <button class="icon-button close-button"
+                    id="menu-close"
+                    aria-label="Close navigation menu">
+                &times;
+            </button>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Purchase</a></li>
+            <li><a href="index.html">Traditional Toys</a></li>
+            <li><a href="heritage.html">Our Heritage</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        <div class="menu-footer">
+            Celebrating India's Traditional Crafts
+        </div>
+
+    </nav>
+
+
+    <section class="heritage-hero">
+
+        <div class="heritage-intro">
+
+            <p class="heritage-label">OUR ROOTS • OUR CULTURE • OUR ART</p>
+
+            <h1>Preserving the Beauty of Indian Heritage</h1>
+
+            <p>
+                Indian handicrafts are more than beautiful creations.
+                They carry generations of stories, traditions and skills.
+                Every handmade piece reflects the creativity and dedication
+                of the artisans behind it.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="heritage-animation">
+
+        <div class="animation-content">
+
+            <p class="heritage-label">THE ART OF HANDMAKING</p>
+
+            <h2>The Beauty of Handcrafted Art</h2>
+
+            <p>
+                Behind every handcrafted creation is an artisan,
+                a traditional skill and a story worth preserving.
+                From shaping clay to carving wood, every detail
+                reflects the beauty of Indian craftsmanship.
+            </p>
+
+        </div>
+
+
+        <div class="animation-container">
+
+            <lottie-player
+                src="images/pottery-animation.json"
+                background="transparent"
+                speed="1"
+                style="width: 100%; max-width: 400px; height: 350px;"
+                loop
+                autoplay>
+            </lottie-player>
+
+        </div>
+
+    </section>
+    
+    <div class="music-player">
+        <audio id="background-music" loop>
+            <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <button id="music-toggle">
+            Play Traditional Music ♫
+        </button>
+    </div>
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Shilpa Kalaa. Celebrating Indian Handicrafts.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

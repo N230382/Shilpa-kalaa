@@ -45,12 +45,16 @@
                 <i class="fi fi-rr-search"></i>
             </button>
 
+            <button id="music-toggle" class="icon-button" aria-label="Pause music">
+                <i class="fi fi-rr-volume"></i>
+            </button>
+
             <button class="icon-button" aria-label="Shopping cart">
                 <i class="fi fi-rr-shopping-cart"></i>
             </button>
 
             <button class="icon-button" aria-label="User account">
-                <i class="fi fi-ts-circle-user"></i>
+                <i class="fi fi-rr-user" aria-hidden="true"></i>
             </button>
 
         </div>
@@ -197,6 +201,16 @@
         </section>
 
     </main>
+    <div class="music-player">
+        <audio id="background-music" loop>
+            <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <button id="music-toggle">
+            Play Traditional Music ♫
+        </button>
+    </div>
 
 
     <!-- FOOTER -->

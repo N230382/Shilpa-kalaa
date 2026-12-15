@@ -50,3 +50,26 @@ menuLinks.forEach(function(link){
         closeMenu();
     });
 });
+
+
+
+const music = document.getElementById("background-music");
+const musicButton = document.getElementById("music-toggle");
+
+if (music && musicButton) {
+
+    musicButton.addEventListener("click", function () {
+
+        if (music.paused) {
+            music.play();
+            musicButton.innerHTML = '<i class="fi fi-rr-volume"></i>';
+            musicButton.setAttribute("aria-label", "Pause music");
+        } else {
+            music.pause();
+            musicButton.innerHTML = '<i class="fi fi-rr-volume-slash"></i>';
+            musicButton.setAttribute("aria-label", "Play music");
+        }
+
+    });
+
+}
