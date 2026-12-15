@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Shilpa-Kalaa | Traditional Crafts</title>
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-thin-straight/css/uicons-thin-straight.css">
@@ -13,11 +12,7 @@
 </head>
 
 <body>
-
-    <!-- Header -->
     <header class="header">
-
-        <!-- Left: Menu icon -->
         <div class="header-left">
             <button class="icon-button menu-button"
                     id="menu-open"
@@ -25,24 +20,22 @@
                 <i class="fi fi-sr-menu-burger"></i>
             </button>
         </div>
-
-        <!-- Center: Website logo -->
         <div class="header-logo">
-            <a href="#">
+            <a href="index.html">
                 <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
                      alt="Shilpa Kalaa Logo">
             </a>
         </div>
 
-        <!-- Right: Header icons -->
         <div class="header-right">
-
             <button class="icon-button" aria-label="Search">
                 <i class="fi fi-rr-search"></i>
             </button>
 
-            <button id="music-toggle" class="icon-button" aria-label="Pause music">
-                <i class="fi fi-rr-volume"></i>
+            <button id="music-toggle"
+                    class="icon-button"
+                    aria-label="Play music">
+                <i class="fi fi-rr-volume-slash"></i>
             </button>
 
             <button class="icon-button" aria-label="Shopping cart">
@@ -50,19 +43,16 @@
             </button>
 
             <button class="icon-button" aria-label="User account">
-                <i class="fi fi-rr-user" aria-hidden="true"></i>
+                <i class="fi fi-rr-user"></i>
             </button>
-
         </div>
-
     </header>
 
-    <div class="overlay" id="overlay"></div>
 
+    <div class="overlay" id="overlay"></div>
     <nav class="side-menu" id="side-menu"
          aria-label="Main navigation"
          aria-hidden="true">
-
         <div class="menu-header">
             <h2>Explore Shilpa-Kalaa</h2>
 
@@ -72,29 +62,26 @@
                 &times;
             </button>
         </div>
-
         <ul>
-            <li><a href="#home">Home</a></li>
+            <li><a href="index.html#home">Home</a></li>
             <li><a href="shop.html">Purchase</a></li>
-            <li><a href="#toys">Traditional Toys</a></li>
+            <li><a href="index.html#toys">Traditional Toys</a></li>
             <li><a href="heritage.html">Our Heritage</a></li>
             <li><a href="#">About Us</a></li>
             <li><a href="#">Contact Us</a></li>
         </ul>
-
         <div class="menu-footer">
             Celebrating India's Traditional Crafts
         </div>
-
     </nav>
 
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1>Discover the Beauty of
-                <span> Indian Handicrafts</span>
+            <h1>
+                Discover the Beauty of
+                <span>Indian Handicrafts</span>
             </h1>
             <p>Tradition in Your Hands</p>
-
             <a href="#toys" class="hero-button">
                 Explore Toys <span>→</span>
             </a>
@@ -102,11 +89,10 @@
     </section>
 
 
+ 
     <section class="toys-section" id="toys">
-
         <div class="section-heading">
             <h2>Explore Traditional Toys</h2>
-
             <p>
                 Discover the beauty of India's handcrafted toys,
                 created with tradition, creativity and love.
@@ -116,16 +102,13 @@
         <div class="toys-container">
             <div class="toy-card">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQajwc3xyG0Ib06oieHBcGDfESKaIvMV-uC4jVjWZdWicaLTRiX0rVrKUE&s=10"
-                    alt="Kondapalli wooden toys">
-
+                     alt="Kondapalli wooden toys">
                 <div class="toy-info">
                     <h3>Kondapalli Toys</h3>
-
                     <p>
                         Beautifully handcrafted wooden toys
                         from Andhra Pradesh.
                     </p>
-
                     <a href="#" class="toy-button">
                         Explore Collection
                     </a>
@@ -134,8 +117,7 @@
 
             <div class="toy-card">
                 <img src="https://static.toiimg.com/thumb/90933087/Channapatna-toys.jpg?width=1200&height=900"
-                    alt="Channapatna wooden toys">
-
+                     alt="Channapatna wooden toys">
                 <div class="toy-info">
                     <h3>Channapatna Toys</h3>
 
@@ -150,11 +132,12 @@
                 </div>
             </div>
 
+
             <div class="toy-card">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLhG14v8PCIKNMx-IhXiCj-YnPD9XcBvfLdrf7_AL6B3-jBwquzMclEf0&s=10"
-                    alt="Etikoppaka wooden toys">
-
+                     alt="Etikoppaka wooden toys">
                 <div class="toy-info">
+
                     <h3>Etikoppaka Toys</h3>
 
                     <p>
@@ -167,36 +150,24 @@
                     </a>
                 </div>
             </div>
-            <section>
-                <div>
-
-                </div>
-            </section>
-
         </div>
-
     </section>
 
-    <div class="music-player">
-        <audio id="background-music" loop>
-            <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
-            Your browser does not support audio.
-        </audio>
 
-        <button id="music-toggle">
-            Play Traditional Music ♫
-        </button>
-    </div>
+    <audio id="background-music" autoplay loop preload="auto">
+        <source src="audio/pleasant-background-music.mp3"
+                type="audio/mpeg">
+
+        Your browser does not support audio.
+    </audio>
+
 
     <footer class="footer">
-
         <p>
             &copy; 2026 Shilpa-Kalaa.
             Celebrating India's Traditional Handicrafts.
         </p>
-
     </footer>
-
 
 
     <script src="script.js"></script>

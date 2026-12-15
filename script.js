@@ -53,23 +53,42 @@ menuLinks.forEach(function(link){
 
 
 
+
+// BACKGROUND MUSIC
+
 const music = document.getElementById("background-music");
 const musicButton = document.getElementById("music-toggle");
 
 if (music && musicButton) {
 
+    // Try autoplay when website opens
+    music.play().catch(function () {
+        console.log("Autoplay blocked. Click the music button.");
+    });
+
+    // Music ON / OFF
     musicButton.addEventListener("click", function () {
 
         if (music.paused) {
-            music.play();
-            musicButton.innerHTML = '<i class="fi fi-rr-volume"></i>';
-            musicButton.setAttribute("aria-label", "Pause music");
+            music.play().catch(function (error) {
+                console.log("Unable to play music:", error);
+            });
         } else {
             music.pause();
-            musicButton.innerHTML = '<i class="fi fi-rr-volume-slash"></i>';
-            musicButton.setAttribute("aria-label", "Play music");
         }
 
+    });
+
+    // Update icon when music starts
+    music.addEventListener("play", function () {
+        musicButton.innerHTML = '<i class="fi fi-rr-volume"></i>';
+        musicButton.setAttribute("aria-label", "Pause music");
+    });
+
+    // Update icon when music pauses
+    music.addEventListener("pause", function () {
+        musicButton.innerHTML = '<i class="fi fi-rr-volume-slash"></i>';
+        musicButton.setAttribute("aria-label", "Play music");
     });
 
 }

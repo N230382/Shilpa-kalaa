@@ -16,7 +16,6 @@
 
 <body>
     <header class="header">
-
         <div class="header-left">
             <button id="menu-open" class="icon-button" aria-label="Open menu">
                 <i class="fi fi-sr-menu-burger"></i>
@@ -31,13 +30,14 @@
         </div>
 
         <div class="header-right">
-
             <button class="icon-button" aria-label="Search">
                 <i class="fi fi-rr-search"></i>
             </button>
 
-            <button id="music-toggle" class="icon-button" aria-label="Pause music">
-                <i class="fi fi-rr-volume"></i>
+            <button id="music-toggle"
+                    class="icon-button"
+                    aria-label="Play music">
+                <i class="fi fi-rr-volume-slash"></i>
             </button>
 
             <button class="icon-button" aria-label="Shopping cart">
@@ -45,11 +45,9 @@
             </button>
 
             <button class="icon-button" aria-label="User account">
-                <i class="fi fi-rr-user" aria-hidden="true"></i>
+                <i class="fi fi-rr-user"></i>
             </button>
-
         </div>
-
     </header>
 
     <div class="overlay" id="overlay"></div>
@@ -69,9 +67,9 @@
         </div>
 
         <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="shop.html">Purchase</a></li>
-            <li><a href="index.html">Traditional Toys</a></li>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="shop.html#shop">Purchase</a></li>
+            <li><a href="index.html#toys">Traditional Toys</a></li>
             <li><a href="heritage.html">Our Heritage</a></li>
             <li><a href="#">About Us</a></li>
             <li><a href="#">Contact Us</a></li>
@@ -85,9 +83,7 @@
 
 
     <section class="heritage-hero">
-
         <div class="heritage-intro">
-
             <p class="heritage-label">OUR ROOTS • OUR CULTURE • OUR ART</p>
 
             <h1>Preserving the Beauty of Indian Heritage</h1>
@@ -98,16 +94,12 @@
                 Every handmade piece reflects the creativity and dedication
                 of the artisans behind it.
             </p>
-
         </div>
-
     </section>
 
 
     <section class="heritage-animation">
-
         <div class="animation-content">
-
             <p class="heritage-label">THE ART OF HANDMAKING</p>
 
             <h2>The Beauty of Handcrafted Art</h2>
@@ -132,26 +124,17 @@
                 loop
                 autoplay>
             </lottie-player>
-
         </div>
-
     </section>
     
-    <div class="music-player">
-        <audio id="background-music" loop>
-            <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
+    <audio id="background-music" autoplay loop preload="auto">
+        <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
             Your browser does not support audio.
-        </audio>
+    </audio>
 
-        <button id="music-toggle">
-            Play Traditional Music ♫
-        </button>
-    </div>
 
     <footer class="footer">
-
         <p>&copy; 2026 Shilpa Kalaa. Celebrating Indian Handicrafts.</p>
-
     </footer>
 
     <script src="script.js"></script>
