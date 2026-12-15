@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop Traditional Handicrafts | Shilpa-Kalaa</title>
+
+    <link rel="stylesheet" href="styling.css">
+
+    <!-- Flaticon Icons -->
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/uicons-thin-straight/css/uicons-thin-straight.css">
+
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+
+</head>
+
+<body>
+    <header class="header">
+
+        <div class="header-left">
+            <button class="icon-button menu-button"
+                id="menu-open"
+                aria-label="Open navigation menu">
+                <i class="fi fi-sr-menu-burger"></i>
+            </button>
+        </div>
+
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
+                    alt="Shilpa Kalaa Logo">
+            </a>
+        </div>
+
+        <div class="header-right">
+
+            <button class="icon-button" aria-label="Search">
+                <i class="fi fi-rr-search"></i>
+            </button>
+
+            <button class="icon-button" aria-label="Shopping cart">
+                <i class="fi fi-rr-shopping-cart"></i>
+            </button>
+
+            <button class="icon-button" aria-label="User account">
+                <i class="fi fi-ts-circle-user"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+    <nav class="side-menu"
+        id="side-menu"
+        aria-label="Main navigation"
+        aria-hidden="true">
+
+        <div class="menu-header">
+
+            <h2>Explore Shilpa-Kalaa</h2>
+
+            <button class="icon-button close-button"
+                id="menu-close"
+                aria-label="Close navigation menu">
+                &times;
+            </button>
+
+        </div>
+
+        <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="shop.html#shop">Purchase</a></li>
+            <li><a href="index.html#toys">Traditional handicrafts</a></li>
+            <li><a href="#">Our Heritage</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        <div class="menu-footer">
+            Celebrating India's Traditional Crafts
+        </div>
+
+    </nav>
+
+    <main>
+        <section class="shop-hero">
+
+            <h1>Explore Traditional Handicrafts</h1>
+
+            <p>
+                Discover the beauty of India's traditional craftsmanship,
+                created with culture, creativity and love.
+            </p>
+
+        </section>
+
+
+        <section class="shop-section">
+
+            <div class="shop-search">
+
+                <input
+                    type="text"
+                    id="category-search"
+                    placeholder="Search for handicrafts..."
+                    aria-label="Search handicraft categories">
+
+                <button type="button" aria-label="Search">
+                    <i class="fi fi-rr-search"></i>
+                </button>
+
+            </div>
+
+            <div class="shop-heading">
+
+                <h2>Choose Your Craft Category</h2>
+
+                <p>
+                    Explore a world of traditional Indian art
+                    and craftsmanship.
+                </p>
+
+            </div>
+
+
+            <div class="category-container" id="category-container">
+                <a href="toys.html" class="category-card">
+
+                    <img
+                        src="images/traditional-toys.jpg"
+                        alt="Traditional Indian handcrafted toys">
+
+                    <h3>Traditional Toys</h3>
+
+                    <span>Explore Collection →</span>
+
+                </a>
+
+                <a href="handloom.html" class="category-card">
+
+                    <img
+                        src="images/Handloom-handicraft.jpg"
+                        alt="Traditional Indian handloom textiles">
+
+                    <h3>Handloom</h3>
+
+                    <span>Explore Collection →</span>
+
+                </a>
+
+                <a href="pottery.html" class="category-card">
+                    <img
+                        src="images/Indian-pottery.jpg"
+                        alt="Traditional Indian pottery">
+
+                    <h3>Pottery</h3>
+                    <span>Explore Collection →</span>
+
+                </a>
+
+
+                <!-- METAL CRAFTS -->
+                <a href="metal-crafts.html" class="category-card">
+
+                    <img
+                        src="images/metal-crafts.jpg"
+                        alt="Traditional Indian metal handicrafts">
+
+                    <h3>Metal Crafts</h3>
+
+                    <span>Explore Collection →</span>
+
+                </a>
+
+                <a href="traditional-paintings.html" class="category-card">
+
+                    <img
+                        src="images/traditional-painting.webp"
+                        alt="Traditional Indian paintings">
+
+                    <h3>Traditional Paintings</h3>
+
+                    <span>Explore Collection →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Shilpa-Kalaa.
+            Celebrating India's Traditional Handicrafts.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
