@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traditional Toys | Shilpa-Kalaa</title>
+
+    <!-- Existing website stylesheet -->
+    <link rel="stylesheet" href="styling.css">
+
+    <!-- Traditional toys page stylesheet -->
+    <link rel="stylesheet" href="traditional-toys.css">
+
+    <!-- Flaticon icons -->
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+</head>
+
+<body class="toys-page">
+
+    <!-- HEADER: Reused from shop.html -->
+    <header class="header">
+
+        <div class="header-left">
+            <button class="icon-button menu-button"
+                id="menu-open"
+                aria-label="Open navigation menu">
+                <i class="fi fi-sr-menu-burger"></i>
+            </button>
+        </div>
+
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
+                    alt="Shilpa Kalaa Logo">
+            </a>
+        </div>
+
+        <div class="header-right">
+
+            <button class="icon-button" aria-label="Search">
+                <i class="fi fi-rr-search"></i>
+            </button>
+
+            <button id="music-toggle" class="icon-button"
+                aria-label="Pause music">
+                <i class="fi fi-rr-volume"></i>
+            </button>
+
+            <button class="icon-button" id="cart-open"
+                aria-label="Shopping cart">
+                <i class="fi fi-rr-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+
+            <button class="icon-button" aria-label="User account">
+                <i class="fi fi-rr-user"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- SIDE NAVIGATION: Reused from shop.html -->
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="side-menu"
+        id="side-menu"
+        aria-label="Main navigation"
+        aria-hidden="true">
+
+        <div class="menu-header">
+            <h2>Explore Shilpa-Kalaa</h2>
+
+            <button class="icon-button close-button"
+                id="menu-close"
+                aria-label="Close navigation menu">
+                &times;
+            </button>
+        </div>
+
+        <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="shop.html#shop">Purchase</a></li>
+            <li><a href="index.html#toys">Traditional Handicrafts</a></li>
+            <li><a href="heritage.html">Our Heritage</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        <div class="menu-footer">
+            Celebrating India's Traditional Crafts
+        </div>
+    </nav>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="toys-hero">
+
+            <div class="toys-hero-content">
+                <span class="hero-tag">HANDCRAFTED IN INDIA</span>
+
+                <h1>Little Toys, <br>Beautiful Traditions</h1>
+
+                <p>
+                    Bring home the charm of India's traditional toys.
+                    Discover colourful creations shaped by skilled
+                    artisans and generations of craftsmanship.
+                </p>
+
+                <a href="#toy-collection" class="toys-hero-button">
+                    Explore Collection
+                    <i class="fi fi-rr-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="toys-hero-image">
+                <img src="images/traditional-toys-page-hero-image.jpg"
+                    alt="Collection of colourful traditional Indian toys">
+            </div>
+
+        </section>
+
+
+        <!-- COLLECTION INTRODUCTION -->
+        <section class="collection-section" id="toy-collection">
+
+            <div class="collection-heading">
+                <span class="section-tag">OUR COLLECTION</span>
+
+                <h2>Discover Traditional Toys</h2>
+
+                <p>
+                    Explore handmade treasures from different regions
+                    of India, each carrying its own artistic character.
+                </p>
+            </div>
+
+
+            <!-- SEARCH, FILTER AND SORT -->
+            <div class="toy-toolbar">
+
+                <div class="toy-search">
+                    <i class="fi fi-rr-search"></i>
+
+                    <input type="text"
+                        id="toy-search"
+                        placeholder="Search for a toy..."
+                        aria-label="Search traditional toys">
+                </div>
+
+                <select id="region-filter" aria-label="Filter by region">
+                    <option value="all">All Regions</option>
+                    <option value="andhra">Andhra Pradesh</option>
+                    <option value="karnataka">Karnataka</option>
+                    <option value="tamil-nadu">Tamil Nadu</option>
+                </select>
+
+                <select id="toy-sort" aria-label="Sort toys">
+                    <option value="default">Sort By</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="toy-grid" id="toy-grid">
+
+
+                <!-- TOY 1 -->
+                <article class="toy-card"
+                    data-name="Kondapalli Bommalu"
+                    data-price="850"
+                    data-region="andhra">
+
+                    <div class="toy-image">
+                        <img src="https://m.media-amazon.com/images/I/61Ona-k1mbL._AC_UF1000,1000_QL80_.jpg"
+                            alt="Kondapalli wooden toy">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="kondapalli">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Kondapalli, Andhra Pradesh</span>
+                        <h3>Kondapalli Bommalu</h3>
+
+                        <p>
+                            Traditional wooden figures made using
+                            lightweight Tella Poniki wood and painted
+                            with colourful details.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹850</strong>
+
+                            <button class="add-cart"
+                                data-product="kondapalli">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 2 -->
+                <article class="toy-card"
+                    data-name="Channapatna Toys"
+                    data-price="650"
+                    data-region="karnataka">
+
+                    <div class="toy-image">
+                        <img src="https://imp-art.org/wp-content/uploads/2023/11/channapatna-toys-1l.jpg"
+                            alt="Colourful Channapatna wooden toys">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="channapatna">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Channapatna, Karnataka</span>
+                        <h3>Channapatna Toys</h3>
+
+                        <p>
+                            Smooth wooden toys decorated with the
+                            region's distinctive colourful lacquer finish.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹650</strong>
+
+                            <button class="add-cart"
+                                data-product="channapatna">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 3 -->
+                <article class="toy-card"
+                    data-name="Etikoppaka Toys"
+                    data-price="550"
+                    data-region="andhra">
+
+                    <div class="toy-image">
+                        <img src="https://www.wedtree.com/cdn/shop/files/etikoppaka-toy-krishna-wl3811-wooden-decor-299.jpg?v=1787451455"
+                            alt="Etikoppaka lacquer wooden toys">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="etikoppaka">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Etikoppaka, Andhra Pradesh</span>
+                        <h3>Etikoppaka Toys</h3>
+
+                        <p>
+                            Wooden toys known for their rounded forms
+                            and traditional natural lacquer colours.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹550</strong>
+
+                            <button class="add-cart"
+                                data-product="etikoppaka">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 4 -->
+                <article class="toy-card"
+                    data-name="Thanjavur Thalaiyatti Bommai"
+                    data-price="1200"
+                    data-region="tamil-nadu">
+
+                    <div class="toy-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaiuASkpD1eI8x6UDgHc-som8IcV9PxJIzSSL7PDAUntvsjrOM-KrxNoo&s=10"
+                            alt="Thanjavur traditional dancing doll">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="thanjavur">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Thanjavur, Tamil Nadu</span>
+                        <h3>Thanjavur Bommai</h3>
+
+                        <p>
+                            A traditional bobblehead doll recognised
+                            for its balanced design and gentle movement.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹1,200</strong>
+
+                            <button class="add-cart"
+                                data-product="thanjavur">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 5 -->
+                <article class="toy-card"
+                    data-name="Kondapalli Dasavataram"
+                    data-price="2,400"
+                    data-region="andhra">
+
+                    <div class="toy-image">
+                        <img src="https://www.zishta.com/cdn/shop/files/Dasavataram-set-Zishta-8995-896765.jpg?v=1751696330&width=1200"
+                            alt="Kondapalli Dasavataram wooden figures">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="dasavataram">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Kondapalli, Andhra Pradesh</span>
+                        <h3>Dasavataram Set</h3>
+
+                        <p>
+                            A traditional set of colourful figures
+                            representing the ten avatars of Lord Vishnu.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹2,400</strong>
+
+                            <button class="add-cart"
+                                data-product="dasavataram">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 6 -->
+                <article class="toy-card"
+                    data-name="Channapatna Rattle"
+                    data-price="350"
+                    data-region="karnataka">
+
+                    <div class="toy-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-xsgA9tH05DIeG8e0WzbIAJdf2klswMv09xYkEgh5Sw&s=10g"
+                            alt="Channapatna wooden rattle">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="rattle">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Channapatna, Karnataka</span>
+                        <h3>Wooden Rattle</h3>
+
+                        <p>
+                            A colourful traditional wooden plaything
+                            with a smooth finish and simple design.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹350</strong>
+
+                            <button class="add-cart"
+                                data-product="rattle">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 7 -->
+                <article class="toy-card"
+                    data-name="Etikoppaka Animal Figures"
+                    data-price="450"
+                    data-region="andhra">
+
+                    <div class="toy-image">
+                        <img src="https://www.gitagged.com/media/products/2026-10-11T09-42-52-952Z-m1oyx4-etk-bird-purple-pink-1-.jpg?w=1200&q=78&v=2"
+                            alt="Etikoppaka wooden animal figures">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="animals">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Etikoppaka, Andhra Pradesh</span>
+                        <h3>Animal Figures</h3>
+
+                        <p>
+                            Small decorative animal figures shaped
+                            from wood and finished with traditional colours.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹450</strong>
+
+                            <button class="add-cart"
+                                data-product="animals">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- TOY 8 -->
+                <article class="toy-card"
+                    data-name="Thanjavur Dancing Doll"
+                    data-price="900"
+                    data-region="tamil-nadu">
+
+                    <div class="toy-image">
+                        <img src="https://www.ikyem.com/cdn/shop/files/KD04114-03.jpg?v=1744972386&width=1200"
+                            alt="Thanjavur dancing doll">
+
+                        <span class="toy-label">Handcrafted</span>
+
+                        <button class="view-product"
+                            data-product="dancing-doll">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="toy-info">
+                        <span class="toy-origin">Thanjavur, Tamil Nadu</span>
+                        <h3>Dancing Doll</h3>
+
+                        <p>
+                            A traditional decorative doll designed
+                            to sway gently when moved.
+                        </p>
+
+                        <div class="toy-card-bottom">
+                            <strong>₹900</strong>
+
+                            <button class="add-cart"
+                                data-product="dancing-doll">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-products" id="no-products">
+                No toys found. Try another search.
+            </p>
+
+        </section>
+
+
+        <!-- PRODUCT DETAILS POPUP -->
+        <div class="product-modal" id="product-modal"
+            aria-hidden="true">
+
+            <div class="modal-content">
+
+                <button class="modal-close" id="modal-close"
+                    aria-label="Close product details">
+                    &times;
+                </button>
+
+                <div class="modal-product-image">
+                    <img id="modal-image"
+                        src="images/kondapalli-toys.jpg"
+                        alt="Selected traditional toy">
+                </div>
+
+                <div class="modal-product-info">
+
+                    <span class="section-tag">ARTISAN COLLECTION</span>
+
+                    <h2 id="modal-name">Toy Name</h2>
+
+                    <strong class="modal-price" id="modal-price">
+                        ₹850
+                    </strong>
+
+                    <p id="modal-description">
+                        Product description will appear here.
+                    </p>
+
+                    <div class="product-specifications">
+                        <p><strong>Origin:</strong>
+                            <span id="modal-origin"></span>
+                        </p>
+
+                        <p><strong>Material:</strong>
+                            <span id="modal-material"></span>
+                        </p>
+
+                        <p><strong>Availability:</strong>
+                            <span id="modal-stock">In Stock</span>
+                        </p>
+
+                        <p><strong>Colours:</strong>
+                            <span id="modal-colours"></span>
+                        </p>
+                    </div>
+
+                    <div class="modal-quantity">
+                        <label for="product-quantity">Quantity</label>
+
+                        <input type="number"
+                            id="product-quantity"
+                            min="1"
+                            value="1">
+                    </div>
+
+                    <div class="modal-buttons">
+                        <button class="add-cart" id="modal-add-cart">
+                            Add to Cart
+                        </button>
+
+                        <button class="buy-now" id="buy-now">
+                            Buy Now
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- MAKING VIDEO -->
+                <div class="making-video">
+
+                    <h3>See the Craft Come to Life</h3>
+
+                    <p>
+                        Watch a glimpse of the traditional toy-making process.
+                    </p>
+
+                    <video id="toy-making-video"
+                        controls
+                        preload="metadata"
+                        poster="images/toy-making-thumbnail.jpg">
+
+                        <source src="videos/toy-making.mp4"
+                            type="video/mp4">
+
+                        Your browser does not support video playback.
+                    </video>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- SHOPPING CART PANEL -->
+        <div class="cart-overlay" id="cart-overlay"></div>
+
+        <aside class="cart-panel" id="cart-panel"
+            aria-label="Shopping cart"
+            aria-hidden="true">
+
+            <div class="cart-heading">
+                <h2>Your Shopping Cart</h2>
+
+                <button id="cart-close" aria-label="Close cart">
+                    &times;
+                </button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart">Your cart is empty.</p>
+            </div>
+
+            <div class="cart-summary">
+                <p>
+                    Subtotal
+                    <strong id="cart-subtotal">₹0</strong>
+                </p>
+
+                <p>
+                    Total
+                    <strong id="cart-total">₹0</strong>
+                </p>
+
+                <button id="checkout-button" class="checkout-button">
+                    Proceed to Checkout
+                </button>
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="background-music" autoplay loop preload="auto">
+        <source src="audio/pleasant-background-music.mp3"
+            type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+
+    <!-- FOOTER: Reused from shop.html -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 Shilpa-Kalaa.
+            Celebrating India's Traditional Handicrafts.
+        </p>
+    </footer>
+
+
+    <!-- Existing website JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Page-specific JavaScript will be added next -->
+    <script src="traditional-toys.js"></script>
+
+</body>
+</html>

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Our Heritage | Shilpa Kalaa</title>
+
     <link rel="stylesheet" href="styling.css">
 
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
@@ -17,11 +18,12 @@
 <body>
     <header class="header">
         <div class="header-left">
-            <button id="menu-open" class="icon-button" aria-label="Open menu">
+            <button class="icon-button menu-button"
+                    id="menu-open"
+                    aria-label="Open navigation menu">
                 <i class="fi fi-sr-menu-burger"></i>
             </button>
         </div>
-
         <div class="header-logo">
             <a href="index.html">
                 <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
@@ -36,7 +38,7 @@
 
             <button id="music-toggle"
                     class="icon-button"
-                    aria-label="Pause music">
+                    aria-label="Play music">
                 <i class="fi fi-rr-volume-slash"></i>
             </button>
 
@@ -50,12 +52,12 @@
         </div>
     </header>
 
+
     <div class="overlay" id="overlay"></div>
 
     <nav class="side-menu" id="side-menu"
          aria-label="Main navigation"
          aria-hidden="true">
-
         <div class="menu-header">
             <h2>Explore Shilpa-Kalaa</h2>
 
@@ -65,77 +67,393 @@
                 &times;
             </button>
         </div>
-
         <ul>
             <li><a href="index.html#home">Home</a></li>
-            <li><a href="shop.html#shop">Purchase</a></li>
+            <li><a href="shop.html">Purchase</a></li>
             <li><a href="index.html#toys">Traditional Toys</a></li>
             <li><a href="heritage.html">Our Heritage</a></li>
             <li><a href="#">About Us</a></li>
             <li><a href="#">Contact Us</a></li>
         </ul>
-
         <div class="menu-footer">
             Celebrating India's Traditional Crafts
         </div>
-
     </nav>
 
 
-    <section class="heritage-hero">
-        <div class="heritage-intro">
-            <p class="heritage-label">OUR ROOTS • OUR CULTURE • OUR ART</p>
+    <main>
+        <!-- HERITAGE INTRODUCTION -->
+        <section class="heritage-hero">
+            <div class="heritage-intro">
+                <p class="heritage-label">OUR ROOTS • OUR CULTURE • OUR ART</p>
 
-            <h1>Preserving the Beauty of Indian Heritage</h1>
+                <h1>Discover the Living Heritage of India</h1>
 
-            <p>
-                Indian handicrafts are more than beautiful creations.
-                They carry generations of stories, traditions and skills.
-                Every handmade piece reflects the creativity and dedication
-                of the artisans behind it.
-            </p>
-        </div>
-    </section>
+                <p>
+                    Explore India's rich artistic traditions, where every
+                    handcrafted creation carries generations of stories,
+                    cultural identity and the dedication of skilled artisans.
+                </p>
+            </div>
 
+            <div class="heritage-image">
+                <img src="images/heritage-hero-img.jpeg"
+                     alt="Traditional Indian handicrafts">
 
-    <section class="heritage-animation">
-        <div class="animation-content">
-            <p class="heritage-label">THE ART OF HANDMAKING</p>
-
-            <h2>The Beauty of Handcrafted Art</h2>
-
-            <p>
-                Behind every handcrafted creation is an artisan,
-                a traditional skill and a story worth preserving.
-                From shaping clay to carving wood, every detail
-                reflects the beauty of Indian craftsmanship.
-            </p>
-
-        </div>
+                <div class="heritage-image-text">
+                    <h2>Stories Crafted by Hand</h2>
+                    <p>Every craft has a story. Every artisan keeps it alive.</p>
+                </div>
+            </div>
+        </section>
 
 
-        <div class="animation-container">
+        <!-- HERITAGE CATEGORIES SECTION -->
+        <section class="heritage-stories">
 
-            <lottie-player
-                src="images/pottery-animation.json"
-                background="transparent"
-                speed="1"
-                style="width: 100%; max-width: 400px; height: 350px;"
-                loop
-                autoplay>
-            </lottie-player>
-        </div>
-    </section>
-    
-    <audio id="background-music" autoplay loop preload="auto">
-        <source src="audio/pleasant-background-music.mp3" type="audio/mpeg">
-            Your browser does not support audio.
+            <!-- 1. TRADITIONAL TOYS -->
+            <section class="heritage-category" id="traditional-toys">
+
+                <div class="category-heading">
+                    <p>INDIA'S PLAYFUL HERITAGE</p>
+                    <h2>Traditional Toys</h2>
+                    <p>
+                        Discover the traditional toys of India and the stories
+                        behind the artisans who create them.
+                    </p>
+                </div>
+                    
+                    
+                <div class="craft-stories" id="toys-stories">
+
+                    <div class="craft-card-container">
+
+                        <!-- CARD 1: KONDAPALLI TOYS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <!-- FRONT SIDE -->
+                                <div class="flip-card-front">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQajwc3xyG0Ib06oieHBcGDfESKaIvMV-uC4jVjWZdWicaLTRiX0rVrKUE&s=10"
+                                        alt="Kondapalli traditional wooden toys">
+
+                                    <div class="card-title">
+                                        <h3>Kondapalli Bommalu</h3>
+                                        <p>Andhra Pradesh</p>
+                                    </div>
+                                </div>
+
+                                <!-- BACK SIDE -->
+                                <div class="flip-card-back">
+                                    <h3>Kondapalli Bommalu</h3>
+
+                                    <p><strong>Origin:</strong> Kondapalli village, Andhra Pradesh.</p>
+
+                                    <p><strong>History:</strong>
+                                        Discover the history of this traditional wooden toy craft.
+                                    </p>
+
+                                    <p><strong>Materials:</strong>
+                                        Traditionally made using soft Tella Poniki wood.
+                                    </p>
+
+                                    <p><strong>Craftsmanship:</strong>
+                                        Learn how artisans shape, assemble and decorate these toys.
+                                    </p>
+
+                                    <p><strong>Cultural Significance:</strong>
+                                        A treasured part of Andhra Pradesh's artistic heritage.
+                                    </p>
+
+                                    <a href="https://www.youtube.com/watch?v=dgntoG6Tulc"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        <i class="fi fi-brands-youtube"></i>
+                                        Watch on YouTube
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- CARD 2: ETIKKOPAKA TOYS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <div class="flip-card-front">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLhG14v8PCIKNMx-IhXiCj-YnPD9XcBvfLdrf7_AL6B3-jBwquzMclEf0&s=10"
+                                        alt="Etikoppaka lacquer toys">
+
+                                    <div class="card-title">
+                                        <h3>Etikoppaka Bommalu</h3>
+                                        <p>Andhra Pradesh</p>
+                                    </div>
+                                </div>
+
+                                <div class="flip-card-back">
+                                    <h3>Etikoppaka Bommalu</h3>
+
+                                    <p><strong>Origin:</strong> Etikoppaka, Andhra Pradesh.</p>
+
+                                    <p><strong>History:</strong>
+                                        Discover the heritage of this traditional lacquer toy-making craft.
+                                    </p>
+
+                                    <p><strong>Materials:</strong>
+                                        Wood and natural dyes(lakka).
+                                    </p>
+
+                                    <p><strong>Craftsmanship:</strong>
+                                        Explore the traditional turning and lacquering techniques.
+                                    </p>
+
+                                    <p><strong>Cultural Significance:</strong>
+                                        Known for its colourful and distinctive handmade toys.
+                                    </p>
+                                    <a href="https://www.youtube.com/results?search_query=Thanjavur+dancing+doll+making"
+                                    target="_blank" rel="noopener noreferrer">
+                                        Watch on YouTube →
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- CARD 3: CHANNAPATNA TOYS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <div class="flip-card-front">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQajwc3xyG0Ib06oieHBcGDfESKaIvMV-uC4jVjWZdWicaLTRiX0rVrKUE&s=10"
+                                        alt="Channapatna wooden toys">
+
+                                    <div class="card-title">
+                                        <h3>Channapatna Toys</h3>
+                                        <p>Karnataka</p>
+                                    </div>
+                                </div>
+
+                                <div class="flip-card-back">
+                                    <h3>Channapatna Toys</h3>
+
+                                    <p><strong>Origin:</strong> Channapatna, Karnataka.</p>
+
+                                    <p><strong>History:</strong>
+                                        Discover the history of this famous traditional toy-making centre.
+                                    </p>
+
+                                    <p><strong>Materials:</strong>
+                                        Traditionally used wood and colourful lac.
+                                    </p>
+
+                                    <p><strong>Craftsmanship:</strong>
+                                        Learn about wood turning, polishing and lac colouring.
+                                    </p>
+
+                                    <p><strong>Cultural Significance:</strong>
+                                        Recognised for its colourful lacquered wooden toys.
+                                    </p>
+                                    <a href="https://www.youtube.com/results?search_query=Thanjavur+dancing+doll+making"
+                                    target="_blank" rel="noopener noreferrer">
+                                        Watch on YouTube →
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- CARD 4: NIRMAL TOYS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <div class="flip-card-front">
+                                    <img src="images/toys/nirmal.jpg"
+                                        alt="Nirmal traditional wooden toys">
+                                    <div class="card-title">
+                                        <h3>Nirmal Toys</h3>
+                                        <p>Telangana</p>
+                                    </div>
+                                </div>
+
+                                <div class="flip-card-back">
+                                    <h3>Nirmal Toys</h3>
+                                    <p><strong>Origin:</strong> Nirmal, Telangana.</p>
+                                    <p><strong>History:</strong> Part of the region's traditional wooden craft heritage.</p>
+                                    <p><strong>Materials:</strong> Traditionally carved wood and natural colours.</p>
+                                    <p><strong>Craftsmanship:</strong> Artisans shape and decorate wooden figures.</p>
+                                    <p><strong>Significance:</strong> Reflects Telangana's artistic traditions.</p>
+                                    <a href="https://www.youtube.com/results?search_query=Nirmal+toys+making"
+                                    target="_blank" rel="noopener noreferrer">
+                                        Watch on YouTube →
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- CARD 5: KINHAL TOYS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <div class="flip-card-front">
+                                    <img src="images/toys/kinhal.jpg"
+                                        alt="Kinhal traditional wooden toys">
+                                    <div class="card-title">
+                                        <h3>Kinhal Toys</h3>
+                                        <p>Karnataka</p>
+                                    </div>
+                                </div>
+
+                                <div class="flip-card-back">
+                                    <h3>Kinhal Toys</h3>
+                                    <p><strong>Origin:</strong> Kinhal, Koppal district, Karnataka.</p>
+                                    <p><strong>History:</strong> Known for its distinctive traditional wooden craft.</p>
+                                    <p><strong>Materials:</strong> Wood, paper pulp and natural colours.</p>
+                                    <p><strong>Craftsmanship:</strong> Figures are shaped, assembled and painted by hand.</p>
+                                    <p><strong>Significance:</strong> Preserves the region's traditional artisan skills.</p>
+                                    <a href="https://www.youtube.com/results?search_query=Kinhal+toys+making"
+                                    target="_blank" rel="noopener noreferrer">
+                                        Watch on YouTube →
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- CARD 6: THANJAVUR DANCING DOLLS -->
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+
+                                <div class="flip-card-front">
+                                    <img src="images/toys/thanjavur-dancing-doll.jpg"
+                                        alt="Thanjavur dancing doll">
+                                    <div class="card-title">
+                                        <h3>Thanjavur Dancing Dolls</h3>
+                                        <p>Tamil Nadu</p>
+                                    </div>
+                                </div>
+
+                                <div class="flip-card-back">
+                                    <h3>Thanjavur Dancing Dolls</h3>
+                                    <p><strong>Origin:</strong> Thanjavur, Tamil Nadu.</p>
+                                    <p><strong>History:</strong> A traditional doll-making craft associated with Thanjavur.</p>
+                                    <p><strong>Materials:</strong> Traditionally made using papier-mâché or clay.</p>
+                                    <p><strong>Craftsmanship:</strong> Designed with a weighted base that creates a swaying motion.</p>
+                                    <p><strong>Significance:</strong> A popular part of Tamil Nadu's cultural heritage.</p>
+                                    <a href="https://www.youtube.com/results?search_query=Thanjavur+dancing+doll+making"
+                                    target="_blank" rel="noopener noreferrer">
+                                        Watch on YouTube →
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <button class="explore-more-btn"
+                                type="button"
+                                aria-label="Explore more traditional toys">
+                            <span>EXPLORE MORE</span>
+                            <span class="explore-arrow">→</span>
+                        </button>
+                </div>
+                
+            </section>
+
+
+            <!-- 2. HANDLOOM -->
+            <section class="heritage-category" id="handloom">
+
+                <div class="category-heading">
+                    <p>THREADS OF TRADITION</p>
+                    <h2>Traditional Handloom</h2>
+                    <p>
+                        Explore India's regional weaving traditions, fabrics,
+                        patterns and craftsmanship.
+                    </p>
+                </div>
+
+                <div class="craft-stories" id="handloom-stories">
+                    <!-- Handloom stories will be added here -->
+                </div>
+
+            </section>
+
+
+            <!-- 3. POTTERY -->
+            <section class="heritage-category" id="pottery">
+
+                <div class="category-heading">
+                    <p>SHAPED BY HAND</p>
+                    <h2>Traditional Pottery</h2>
+                    <p>
+                        Discover India's pottery traditions, clay art,
+                        techniques and regional designs.
+                    </p>
+                </div>
+
+                <div class="craft-stories" id="pottery-stories">
+                    <!-- Pottery stories will be added here -->
+                </div>
+
+            </section>
+
+
+            <!-- 4. METAL CRAFTS -->
+            <section class="heritage-category" id="metal-crafts">
+
+                <div class="category-heading">
+                    <p>THE ART OF METAL</p>
+                    <h2>Traditional Metal Crafts</h2>
+                    <p>
+                        Explore the remarkable metalworking traditions
+                        preserved by Indian artisans.
+                    </p>
+                </div>
+
+                <div class="craft-stories" id="metal-stories">
+                    <!-- Metal craft stories will be added here -->
+                </div>
+
+            </section>
+
+
+            <!-- 5. TRADITIONAL PAINTINGS -->
+            <section class="heritage-category" id="traditional-paintings">
+
+                <div class="category-heading">
+                    <p>COLOURS OF CULTURE</p>
+                    <h2>Traditional Paintings</h2>
+                    <p>
+                        Discover India's regional painting styles,
+                        cultural stories and artistic techniques.
+                    </p>
+                </div>
+
+                <div class="craft-stories" id="painting-stories">
+                    <!-- Painting stories will be added here -->
+                </div>
+
+            </section>
+        </section>
+    </main>
+
+    <audio id="background-music" loop preload="auto">
+        <source src="audio/pleasant-background-music.mp3"
+                type="audio/mpeg">
+
+        Your browser does not support audio.
     </audio>
 
-
+    
     <footer class="footer">
-        <p>&copy; 2026 Shilpa Kalaa. Celebrating Indian Handicrafts.</p>
+        <p>
+            &copy; 2026 Shilpa-Kalaa.
+            Celebrating India's Traditional Handicrafts.
+        </p>
     </footer>
+
 
     <script src="script.js"></script>
 

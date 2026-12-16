@@ -1,5 +1,4 @@
 
-/* Basic reset */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +11,10 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Header */
+/* =================================
+   HEADER
+================================= */
+
 .header {
     width: 100%;
     height: 180px;
@@ -71,8 +73,10 @@ body {
     color: #C65B23;
 }
 
+/* =================================
+   SIDE NAVIGATION
+================================= */
 
-/* Side navigation */
 .side-menu {
     position: fixed;
     top: 0;
@@ -157,6 +161,9 @@ body {
     display: block;
 }
 
+/* =================================
+   HOME HERO SECTION
+================================= */
 
 .hero {
     width: 100%;
@@ -241,8 +248,10 @@ body {
     transform: translateY(-3px);
 }
 
+/* =================================
+   TRADITIONAL TOYS SECTION
+================================= */
 
-/* Traditional Toys Section */
 .toys-section {
     padding: 70px 50px;
     background-color: #FBF3DF;
@@ -324,110 +333,9 @@ body {
     background-color: #C65B23;
 }
 
-/* Mobile Responsive */
-@media (max-width: 600px) {
-
-    .toys-section {
-        padding: 45px 20px;
-    }
-
-    .section-heading h2 {
-        font-size: 28px;
-    }
-
-    .section-heading p {
-        font-size: 15px;
-        line-height: 1.6;
-    }
-
-    .toys-container {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .toy-card img {
-        height: 240px;
-    }
-}
-
-/* Tablet Responsive */
-@media (min-width: 601px) and (max-width: 900px) {
-
-    .toys-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
-
-    .header {
-        height: 125px;
-        padding: 10px 15px;
-    }
-
-    .header-logo img {
-        width: 190px;
-        height: 110px;
-    }
-
-    .header-right {
-        gap: 12px;
-    }
-
-    .icon-button {
-        font-size: 19px;
-    }
-
-    .side-menu {
-        width: 280px;
-        left: -300px;
-    }
-
-    .side-menu.active {
-        left: 0;
-    }
-
-     .hero {
-        min-height: 500px;
-        padding: 30px 15px;
-        background-position: center;
-    }
-
-    .hero-content {
-        width: 100%;
-    }
-
-    .hero-content h1 {
-        font-size: 27px;
-        line-height: 1.4;
-    }
-
-    .hero-content h1 span {
-        font-size: 36px;
-    }
-
-    .hero-content p {
-        font-size: 16px;
-        letter-spacing: 1px;
-        margin-top: 15px;
-    }
-
-    .hero-button {
-        font-size: 15px;
-        padding: 12px 25px;
-        margin-top: 25px;
-    }
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-
-/* SHOP HERO SECTION */
+/* =================================
+   SHOP HERO SECTION
+================================= */
 
 .shop-hero {
     background-color: #702B0D;
@@ -447,16 +355,15 @@ html {
     margin-top: 15px;
 }
 
-
-/* SHOP SECTION */
+/* =================================
+   SHOP SECTION
+================================= */
 
 .shop-section {
     padding: 50px 8%;
 }
 
-
 /* SEARCH BAR */
-
 .shop-search {
     display: flex;
     max-width: 600px;
@@ -483,9 +390,7 @@ html {
     font-size: 18px;
 }
 
-
 /* CATEGORY HEADING */
-
 .shop-heading {
     text-align: center;
     margin-bottom: 35px;
@@ -502,9 +407,7 @@ html {
     color: #666;
 }
 
-
 /* CATEGORY CARDS */
-
 .category-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -544,15 +447,318 @@ html {
     border-color: #9B4A20;
 }
 
-.footer{
+
+/* =========================================
+   HERITAGE INTRODUCTION
+========================================= */
+
+.heritage-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    padding: 70px 8%;
+    min-height: 520px;
+
+    background-color: #FBF3DF;
+}
+
+/* Left-side introduction */
+
+.heritage-intro {
+    flex: 1;
+    max-width: 520px;
+}
+
+.heritage-label {
+    color: #A65B32;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.heritage-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    line-height: 1.2;
+    color: #702B0D;
+    margin-bottom: 22px;
+}
+
+.heritage-intro > p:last-child {
+    color: #62564D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Right-side image */
+
+.heritage-image {
+    flex: 1;
+    max-width: 550px;
+    height: 380px;
+
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.heritage-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.heritage-image:hover img {
+    transform: scale(1.06);
+}
+
+/* Image overlay text */
+
+.heritage-image-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 35px 25px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(35, 19, 10, 0.85)
+    );
+}
+
+.heritage-image-text h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.heritage-image-text p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HERITAGE TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .heritage-hero {
+        gap: 30px;
+        padding: 55px 6%;
+    }
+
+    .heritage-intro h1 {
+        font-size: 38px;
+    }
+
+    .heritage-image {
+        height: 330px;
+    }
+
+    .heritage-categories {
+        padding: 55px 8%;
+    }
+}
+
+
+/* =========================================
+   HERITAGE MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Introduction */
+
+    .heritage-hero {
+        flex-direction: column;
+        padding: 45px 6%;
+        gap: 30px;
+    }
+
+    .heritage-intro {
+        max-width: 100%;
+    }
+
+    .heritage-intro h1 {
+        font-size: 36px;
+    }
+
+    .heritage-image {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+    }
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
     background-color: #702B0D;
     color: wheat;
     text-align: center;
     padding: 5px 2px;
 }
 
+/* =================================
+   MUSIC BUTTON
+================================= */
 
-/* RESPONSIVE DESIGN */
+#music-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #702B0D;
+}
+
+/* =================================
+   SMOOTH SCROLLING
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    /* Header */
+    .header {
+        height: 125px;
+        padding: 10px 15px;
+    }
+
+    .header-logo img {
+        width: 190px;
+        height: 110px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .icon-button {
+        font-size: 19px;
+    }
+
+    /* Side menu */
+    .side-menu {
+        width: 280px;
+        left: -300px;
+    }
+
+    .side-menu.active {
+        left: 0;
+    }
+
+    /* Home hero */
+    .hero {
+        min-height: 500px;
+        padding: 30px 15px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+        line-height: 1.4;
+    }
+
+    .hero-content h1 span {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-top: 15px;
+    }
+
+    .hero-button {
+        font-size: 15px;
+        padding: 12px 25px;
+        margin-top: 25px;
+    }
+
+    /* Toys section */
+    .toys-section {
+        padding: 45px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .toys-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .toy-card img {
+        height: 240px;
+    }
+
+    /* Shop section */
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-section {
+        padding: 35px 20px;
+    }
+
+    .shop-hero {
+        padding: 45px 20px;
+    }
+
+    .category-card img {
+        height: 220px;
+    }
+}
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .toys-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =================================
+   SHOP RESPONSIVE DESIGN
+================================= */
 
 @media (max-width: 768px) {
 
@@ -593,91 +799,430 @@ html {
     }
 }
 
-.heritage-hero {
-    background-color: #FFF8EF;
+
+/* ===================================
+   HERITAGE STORIES SECTION
+=================================== */
+
+.heritage-stories {
+    width: 100%;
+    padding: 50px 8%;
+    background-color: #FBF3DF;
+}
+
+/* Individual category sections */
+
+.heritage-category {
+    padding: 55px 0;
+    border-bottom: 1px solid #D8C3A5;
+}
+
+/* Category heading */
+
+.category-heading {
     text-align: center;
-    padding: 90px 20px;
+    max-width: 800px;
+    margin: 0 auto 45px;
 }
 
-.heritage-intro {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.heritage-label {
-    color: #A65B32;
+.category-heading > p:first-child {
+    color: #A36B35;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 3px;
-    margin-bottom: 22px;
+    margin-bottom: 12px;
 }
 
-.heritage-hero h1 {
-    font-family: Georgia, serif;
-    font-size: 48px;
-    font-weight: normal;
-    line-height: 1.25;
-    color: #702B0D;
-    margin-bottom: 25px;
-}
-
-.heritage-intro > p:last-child {
-    font-size: 18px;
-    line-height: 1.8;
-    color: #62564D;
-    max-width: 720px;
-    margin: 0 auto;
-}
-
-.heritage-animation {
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    gap: 30px;
-    padding: 50px 8%;
-    background-color: #FFF8EF;
-}
-
-.animation-content {
-    max-width: 500px;
-}
-
-.animation-content h2 {
-    font-family: Georgia, serif;
-    font-size: 35px;
-    color: #702B0D;
+.category-heading h2 {
+    color: #4A2D1B;
+    font-size: 38px;
     margin-bottom: 15px;
+    font-family: Georgia, serif;
 }
 
-.animation-content p {
-    font-size: 18px;
-    line-height: 1.6;
-    color: #555;
+.category-heading > p:last-child {
+    color: #6E5948;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
-.animation-container {
+/* Craft stories */
+
+.craft-stories {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
+    gap: 45px;
 }
 
+/* Individual craft story */
+
+.craft-story {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    align-items: center;
+    gap: 35px;
+    padding: 25px;
+    background-color: #F5E8D2;
+    border-radius: 12px;
+}
+
+/* Alternate image and text positions */
+
+.craft-story:nth-child(even) {
+    grid-template-columns: 58% 42%;
+}
+
+.craft-story:nth-child(even) .craft-story-image {
+    order: 2;
+}
+
+.craft-story:nth-child(even) .craft-story-content {
+    order: 1;
+}
+
+/* Craft image */
+
+.craft-story-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.craft-story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.craft-story-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Craft information */
+
+.craft-story-content {
+    padding: 15px;
+}
+
+.craft-story-content h3 {
+    color: #633D24;
+    font-size: 27px;
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+.craft-origin {
+    color: #A36B35;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.craft-story-content h4 {
+    color: #704525;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+.craft-story-content p {
+    color: #59483A;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* YouTube video link */
+
+.craft-story-content a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 11px 20px;
+    background-color: #754B2C;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.craft-story-content a:hover {
+    background-color: #A36B35;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .heritage-stories {
+        padding: 30px 5%;
+    }
+
+    .category-heading h2 {
+        font-size: 29px;
+    }
+
+    .craft-story,
+    .craft-story:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .craft-story:nth-child(even) .craft-story-image,
+    .craft-story:nth-child(even) .craft-story-content {
+        order: initial;
+    }
+
+    .craft-story-image {
+        height: 260px;
+    }
+
+    .craft-story-content {
+        padding: 10px 5px;
+    }
+
+    .craft-story-content h3 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* ==================================
+   HERITAGE FLIP CARDS
+================================== */
+
+.craft-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+/* Main card */
+
+.flip-card {
+    height: 420px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+/* Inner card */
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+}
+
+/* Flip on hover */
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front and back common styles */
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    backface-visibility: hidden;
+}
+
+/* Front side */
+
+.flip-card-front {
+    background-color: #F5E8D2;
+    box-shadow: 0 5px 18px rgba(70, 45, 25, 0.15);
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Image title overlay */
+
+.card-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 18px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(30, 20, 12, 0.9)
+    );
+}
+
+.card-title h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.card-title p {
+    font-size: 13px;
+}
+
+/* Back side */
+
+.flip-card-back {
+    background-color: #754B2C;
+    color: #FFF8EA;
+    padding: 25px;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 5px 18px rgba(70, 45, 25, 0.15);
+}
+
+.flip-card-back h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #F6D9A8;
+}
+
+.flip-card-back p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.flip-card-back strong {
+    color: #F6D9A8;
+}
+
+/* YouTube link */
+
+.flip-card-back a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #F6D9A8;
+    color: #4A2D1B;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.flip-card-back a:hover {
+    background-color: white;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .craft-card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
 
 @media (max-width: 600px) {
-    .heritage-animation {
-        flex-direction: column;
-        text-align: center;
-        padding: 35px 20px;
+    .craft-card-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
     }
 
-    .animation-content h2 {
-        font-size: 28px;
+    .flip-card {
+        height: 400px;
     }
 }
 
-#music-toggle {
-    background: none;
+
+/* HORIZONTAL CRAFT GALLERY */
+
+.craft-gallery {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+}
+
+.craft-card-container {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 10px 5px 20px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+
+    /* Hide default scrollbar */
+    scrollbar-width: none;
+}
+
+.craft-card-container::-webkit-scrollbar {
+    display: none;
+}
+
+.flip-card {
+    flex: 0 0 calc((100% - 50px) / 3);
+    scroll-snap-align: start;
+}
+
+.craft-gallery {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.craft-card-container {
+    width: 100%;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 10px 5px 20px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.craft-card-container::-webkit-scrollbar {
+    display: none;
+}
+
+.flip-card {
+    flex: 0 0 calc((100% - 50px) / 3);
+    scroll-snap-align: start;
+}
+
+.explore-more-btn {
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 5px;
     border: none;
+    background: transparent;
+    color: #754B2C;
+    font-weight: bold;
+    letter-spacing: 2px;
     cursor: pointer;
-    font-size: 20px;
-    color: #702B0D;
+}
+
+.explore-arrow {
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.explore-more-btn:hover .explore-arrow {
+    transform: translateX(6px);
 }
