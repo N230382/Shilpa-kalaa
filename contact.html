@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Shilpa Kalaa</title>
+
+    <link rel="stylesheet" href="styling.css">
+    <link rel="stylesheet" href="about-contact.css">
+
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+</head>
+
+<body class="info-page contact-page">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <button class="icon-button" id="menu-open">
+                <i class="fi fi-rr-menu-burger"></i>
+            </button>
+        </div>
+
+        <a href="index.html" class="header-logo">
+            <img src="images/Shilpa Kalaa Traditional Crafts Logo.png"
+                 alt="Shilpa Kalaa Logo">
+        </a>
+
+        <div class="header-right">
+            <button class="icon-button" id="music-toggle">
+                <i class="fi fi-rr-volume"></i>
+            </button>
+
+            <a href="shop.html" class="icon-button">
+                <i class="fi fi-rr-shopping-bag"></i>
+            </a>
+
+            <a href="about.html" class="icon-button">
+                <i class="fi fi-rr-info"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Side Menu -->
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="side-menu" id="side-menu">
+        <div class="menu-header">
+            <h2>Shilpa Kalaa</h2>
+            <button id="menu-close">&times;</button>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Purchase</a></li>
+            <li><a href="traditional-toys.html">Traditional Toys</a></li>
+            <li><a href="heritage.html">Our Heritage</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="info-hero contact-hero">
+        <div>
+            <p class="info-subtitle">GET IN TOUCH</p>
+            <h1>Let's Start a Conversation.</h1>
+            <p>
+                Have a question, suggestion or collaboration idea?
+                We would love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <div class="contact-details">
+            <p class="section-label">CONTACT INFORMATION</p>
+            <h2>We'd Love to Hear From You</h2>
+
+            <p>
+                Reach out to us for product enquiries, collaborations
+                or any other information.
+            </p>
+
+            <div class="contact-item">
+                <i class="fi fi-rr-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>hello@shilpakalaa.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fi fi-rr-phone-call"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 98XXX XXXXX</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fi fi-rr-marker"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>Andhra Pradesh, India</p>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank">
+                    Instagram
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank">
+                    Facebook
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+            <h2>Send Us a Message</h2>
+
+            <form id="contact-form">
+
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" id="contact-email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-subject">Subject</label>
+
+                    <select id="contact-subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="Product Enquiry">Product Enquiry</option>
+                        <option value="Order Support">Order Support</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message"
+                              rows="5"
+                              placeholder="Write your message..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="info-button">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Shilpa-Kalaa. Celebrating India's Traditional Handicrafts.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="heritage.html">Our Heritage</a>
+        </div>
+    </footer>
+
+    <audio id="background-music" autoplay loop preload="auto">
+        <source src="audio/pleasant-background-music.mp3"
+                type="audio/mpeg">
+    </audio>
+
+    <script src="about-contact.js"></script>
+</body>
+</html>

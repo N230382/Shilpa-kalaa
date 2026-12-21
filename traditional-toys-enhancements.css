@@ -1,0 +1,140 @@
+/* ==========================================
+   TRADITIONAL TOYS - COLLECTION ENHANCEMENTS
+   Append-only styles; existing stylesheet is untouched.
+========================================== */
+
+.toy-results-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 18px 0 12px;
+}
+.toy-results-line p { margin: 0; color: #765b43; font-size: 0.92rem; }
+.clear-filters-btn {
+    border: 0; background: transparent; color: #80532f;
+    text-decoration: underline; cursor: pointer; font: inherit;
+}
+.load-more-wrap { display: flex; justify-content: center; margin: 30px 0 48px; }
+.load-more-btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 13px 26px; border: 1px solid #80532f; border-radius: 30px;
+    background: #80532f; color: #fff; font: inherit; font-weight: 600;
+    cursor: pointer; transition: transform .2s ease, background .2s ease;
+}
+.load-more-btn:hover { background: #603c24; transform: translateY(-2px); }
+.explore-toy-collections, .related-toys-section { margin: 58px 0; }
+.explore-collection-grid {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;
+    margin-top: 24px;
+}
+.explore-collection-card {
+    display: flex; align-items: center; gap: 12px; min-height: 94px;
+    padding: 18px; border: 1px solid #e4d8c9; border-radius: 12px;
+    background: #fffaf3; color: #493321; text-align: left; cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.explore-collection-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px #56391a18; }
+.explore-collection-icon { font-size: 28px; }
+.explore-collection-card strong, .explore-collection-card small { display: block; }
+.explore-collection-card small { margin-top: 5px; color: #806b58; font-size: .78rem; }
+.explore-collection-arrow { margin-left: auto; font-size: 22px; }
+.related-toys-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+.related-toy-card {
+    display: grid; grid-template-columns: 112px 1fr; gap: 15px; align-items: center;
+    overflow: hidden; border: 1px solid #e6ded4; border-radius: 12px; padding: 12px;
+    background: #fff;
+}
+.related-toy-card img { width: 112px; height: 112px; object-fit: cover; border-radius: 8px; }
+.related-toy-card h3 { margin: 0 0 7px; font-size: 1rem; }
+.related-toy-card p { margin: 0 0 9px; color: #765b43; }
+.related-view-btn { border: 0; padding: 7px 13px; border-radius: 20px; background: #80532f; color: white; cursor: pointer; }
+.toy-card img { max-width: 100%; }
+
+@media (max-width: 900px) {
+    .explore-collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .related-toys-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+    .toy-results-line { align-items: flex-start; }
+    .explore-collection-grid { grid-template-columns: 1fr; }
+    .related-toy-card { grid-template-columns: 92px 1fr; }
+    .related-toy-card img { width: 92px; height: 92px; }
+    .load-more-btn { width: 100%; justify-content: center; }
+}
+
+
+/* =================================
+   CART IMAGE AND ITEM DESIGN
+================================= */
+
+#cart-panel .cart-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e8e0d8;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#cart-panel .cart-item img {
+    width: 78px;
+    height: 78px;
+    min-width: 78px;
+    max-width: 78px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+    background: #f8f5f0;
+    padding: 5px;
+    box-sizing: border-box;
+
+    /* Prevent unwanted zooming */
+    transform: none !important;
+    transition: none !important;
+}
+
+#cart-panel .cart-item img:hover {
+    transform: none !important;
+}
+
+#cart-panel .cart-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+#cart-panel .cart-item-info h3 {
+    font-size: 15px;
+    margin: 0 0 6px;
+    line-height: 1.4;
+}
+
+#cart-panel .cart-item-info p {
+    margin: 0 0 8px;
+    font-weight: 600;
+}
+
+#cart-panel .cart-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#cart-panel .cart-quantity button {
+    width: 27px;
+    height: 27px;
+    border: 1px solid #d8c7b5;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+}
+
+#cart-panel .remove-item {
+    border: none;
+    background: transparent;
+    color: #a33;
+    font-size: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+}

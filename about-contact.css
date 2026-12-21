@@ -1,0 +1,323 @@
+/* Common About and Contact Page Styles */
+
+.info-page {
+    background: #faf7f1;
+    color: #3e3025;
+}
+
+/* Hero Section */
+
+.info-hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        rgba(50, 30, 15, 0.65),
+        rgba(50, 30, 15, 0.65)
+    ),
+    url("images/toys/kondapalli.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.info-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.info-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.info-subtitle,
+.section-label {
+    color: #bd8250;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* About Section */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 9%;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2,
+.purpose-section h2,
+.promise-section h2,
+.contact-details h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.about-content p {
+    line-height: 1.9;
+    color: #6e5b4b;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Purpose Section */
+
+.purpose-section {
+    text-align: center;
+    padding: 70px 8%;
+    background: #f0e7da;
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.purpose-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.purpose-card i {
+    font-size: 35px;
+    color: #a56b3d;
+}
+
+.purpose-card h3 {
+    margin: 18px 0 10px;
+}
+
+.purpose-card p {
+    color: #766657;
+    line-height: 1.7;
+}
+
+/* Promise Section */
+
+.promise-section {
+    text-align: center;
+    padding: 75px 15%;
+}
+
+.promise-section p {
+    line-height: 1.8;
+    color: #6e5b4b;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.info-button {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #8d5632;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.info-button:hover {
+    background: #60391f;
+}
+
+/* Contact Section */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 80px 9%;
+}
+
+.contact-details > p {
+    line-height: 1.8;
+    color: #6e5b4b;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.contact-item i {
+    font-size: 25px;
+    color: #a56b3d;
+}
+
+.contact-item h3 {
+    margin: 0 0 5px;
+}
+
+.contact-item p {
+    margin: 0;
+    color: #766657;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.social-links a {
+    color: #8d5632;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contact Form */
+
+.contact-form-container {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.contact-form-container h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9cabb;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    background: #fffdfb;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Footer */
+
+.info-page .footer {
+    text-align: center;
+    padding: 25px;
+    background: #3e3025;
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .info-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        padding: 50px 7%;
+    }
+
+    .purpose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 50px 7%;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+}
+
+/* ABOUT PAGE - Hero Background */
+.info-page:not(.contact-page) .info-hero {
+    background:
+        linear-gradient(
+            rgba(65, 38, 22, 0.45),
+            rgba(65, 38, 22, 0.65)
+        ),
+        url("images/contact-about-img.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* CONTACT PAGE - Hero Background */
+.contact-hero{
+    background:
+        linear-gradient(
+            rgba(65, 38, 22, 0.65),
+            rgba(65, 38, 22, 0.65)
+        ),
+        url("images/contact-about-img.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* CONTACT PAGE - Footer Background */
+.contact-page .footer {
+    background: #75452f;
+    color: #fff8ef;
+}

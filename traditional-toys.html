@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,6 +11,7 @@
 
     <!-- Traditional toys page stylesheet -->
     <link rel="stylesheet" href="traditional-toys.css">
+    <link rel="stylesheet" href="traditional-toys-enhancements.css">
 
     <!-- Flaticon icons -->
     <link rel="stylesheet"
@@ -88,8 +88,8 @@
             <li><a href="shop.html#shop">Purchase</a></li>
             <li><a href="index.html#toys">Traditional Handicrafts</a></li>
             <li><a href="heritage.html">Our Heritage</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
         </ul>
 
         <div class="menu-footer">
@@ -143,17 +143,23 @@
             </div>
 
 
-            <!-- SEARCH, FILTER AND SORT -->
+            <!-- SEARCH, CATEGORY, REGION AND SORT -->
             <div class="toy-toolbar">
-
                 <div class="toy-search">
                     <i class="fi fi-rr-search"></i>
-
-                    <input type="text"
-                        id="toy-search"
-                        placeholder="Search for a toy..."
+                    <input type="text" id="toy-search"
+                        placeholder="Search by toy, region or material..."
                         aria-label="Search traditional toys">
                 </div>
+
+                <select id="category-filter" aria-label="Filter by toy category">
+                    <option value="all">All Categories</option>
+                    <option value="wooden">Wooden Toys</option>
+                    <option value="dolls">Dolls</option>
+                    <option value="animals">Animal Toys</option>
+                    <option value="sets">Traditional Sets</option>
+                    <option value="play">Traditional Playthings</option>
+                </select>
 
                 <select id="region-filter" aria-label="Filter by region">
                     <option value="all">All Regions</option>
@@ -168,331 +174,65 @@
                     <option value="high-low">Price: High to Low</option>
                     <option value="name">Name: A to Z</option>
                 </select>
-
             </div>
 
-
-            <!-- PRODUCT GRID -->
-            <div class="toy-grid" id="toy-grid">
-
-
-                <!-- TOY 1 -->
-                <article class="toy-card"
-                    data-name="Kondapalli Bommalu"
-                    data-price="850"
-                    data-region="andhra">
-
-                    <div class="toy-image">
-                        <img src="https://m.media-amazon.com/images/I/61Ona-k1mbL._AC_UF1000,1000_QL80_.jpg"
-                            alt="Kondapalli wooden toy">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="kondapalli">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Kondapalli, Andhra Pradesh</span>
-                        <h3>Kondapalli Bommalu</h3>
-
-                        <p>
-                            Traditional wooden figures made using
-                            lightweight Tella Poniki wood and painted
-                            with colourful details.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹850</strong>
-
-                            <button class="add-cart"
-                                data-product="kondapalli">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 2 -->
-                <article class="toy-card"
-                    data-name="Channapatna Toys"
-                    data-price="650"
-                    data-region="karnataka">
-
-                    <div class="toy-image">
-                        <img src="https://imp-art.org/wp-content/uploads/2023/11/channapatna-toys-1l.jpg"
-                            alt="Colourful Channapatna wooden toys">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="channapatna">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Channapatna, Karnataka</span>
-                        <h3>Channapatna Toys</h3>
-
-                        <p>
-                            Smooth wooden toys decorated with the
-                            region's distinctive colourful lacquer finish.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹650</strong>
-
-                            <button class="add-cart"
-                                data-product="channapatna">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 3 -->
-                <article class="toy-card"
-                    data-name="Etikoppaka Toys"
-                    data-price="550"
-                    data-region="andhra">
-
-                    <div class="toy-image">
-                        <img src="https://www.wedtree.com/cdn/shop/files/etikoppaka-toy-krishna-wl3811-wooden-decor-299.jpg?v=1787451455"
-                            alt="Etikoppaka lacquer wooden toys">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="etikoppaka">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Etikoppaka, Andhra Pradesh</span>
-                        <h3>Etikoppaka Toys</h3>
-
-                        <p>
-                            Wooden toys known for their rounded forms
-                            and traditional natural lacquer colours.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹550</strong>
-
-                            <button class="add-cart"
-                                data-product="etikoppaka">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 4 -->
-                <article class="toy-card"
-                    data-name="Thanjavur Thalaiyatti Bommai"
-                    data-price="1200"
-                    data-region="tamil-nadu">
-
-                    <div class="toy-image">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaiuASkpD1eI8x6UDgHc-som8IcV9PxJIzSSL7PDAUntvsjrOM-KrxNoo&s=10"
-                            alt="Thanjavur traditional dancing doll">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="thanjavur">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Thanjavur, Tamil Nadu</span>
-                        <h3>Thanjavur Bommai</h3>
-
-                        <p>
-                            A traditional bobblehead doll recognised
-                            for its balanced design and gentle movement.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹1,200</strong>
-
-                            <button class="add-cart"
-                                data-product="thanjavur">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 5 -->
-                <article class="toy-card"
-                    data-name="Kondapalli Dasavataram"
-                    data-price="2,400"
-                    data-region="andhra">
-
-                    <div class="toy-image">
-                        <img src="https://www.zishta.com/cdn/shop/files/Dasavataram-set-Zishta-8995-896765.jpg?v=1751696330&width=1200"
-                            alt="Kondapalli Dasavataram wooden figures">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="dasavataram">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Kondapalli, Andhra Pradesh</span>
-                        <h3>Dasavataram Set</h3>
-
-                        <p>
-                            A traditional set of colourful figures
-                            representing the ten avatars of Lord Vishnu.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹2,400</strong>
-
-                            <button class="add-cart"
-                                data-product="dasavataram">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 6 -->
-                <article class="toy-card"
-                    data-name="Channapatna Rattle"
-                    data-price="350"
-                    data-region="karnataka">
-
-                    <div class="toy-image">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-xsgA9tH05DIeG8e0WzbIAJdf2klswMv09xYkEgh5Sw&s=10g"
-                            alt="Channapatna wooden rattle">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="rattle">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Channapatna, Karnataka</span>
-                        <h3>Wooden Rattle</h3>
-
-                        <p>
-                            A colourful traditional wooden plaything
-                            with a smooth finish and simple design.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹350</strong>
-
-                            <button class="add-cart"
-                                data-product="rattle">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 7 -->
-                <article class="toy-card"
-                    data-name="Etikoppaka Animal Figures"
-                    data-price="450"
-                    data-region="andhra">
-
-                    <div class="toy-image">
-                        <img src="https://www.gitagged.com/media/products/2026-10-11T09-42-52-952Z-m1oyx4-etk-bird-purple-pink-1-.jpg?w=1200&q=78&v=2"
-                            alt="Etikoppaka wooden animal figures">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="animals">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Etikoppaka, Andhra Pradesh</span>
-                        <h3>Animal Figures</h3>
-
-                        <p>
-                            Small decorative animal figures shaped
-                            from wood and finished with traditional colours.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹450</strong>
-
-                            <button class="add-cart"
-                                data-product="animals">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- TOY 8 -->
-                <article class="toy-card"
-                    data-name="Thanjavur Dancing Doll"
-                    data-price="900"
-                    data-region="tamil-nadu">
-
-                    <div class="toy-image">
-                        <img src="https://www.ikyem.com/cdn/shop/files/KD04114-03.jpg?v=1744972386&width=1200"
-                            alt="Thanjavur dancing doll">
-
-                        <span class="toy-label">Handcrafted</span>
-
-                        <button class="view-product"
-                            data-product="dancing-doll">
-                            View Details
-                        </button>
-                    </div>
-
-                    <div class="toy-info">
-                        <span class="toy-origin">Thanjavur, Tamil Nadu</span>
-                        <h3>Dancing Doll</h3>
-
-                        <p>
-                            A traditional decorative doll designed
-                            to sway gently when moved.
-                        </p>
-
-                        <div class="toy-card-bottom">
-                            <strong>₹900</strong>
-
-                            <button class="add-cart"
-                                data-product="dancing-doll">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
+            <!-- PRODUCT GRID: cards are created from the product data in traditional-toys.js -->
+            <div class="toy-results-line">
+                <p id="toy-results-count" aria-live="polite">Loading toy collections...</p>
+                <button type="button" id="clear-toy-filters" class="clear-filters-btn">Clear filters</button>
             </div>
 
-            <p class="no-products" id="no-products">
-                No toys found. Try another search.
+            <div class="toy-grid" id="toy-grid"></div>
+
+            <p class="no-products" id="no-products" style="display:none;">
+                No toys found. Try another search or filter.
             </p>
+
+            <div class="load-more-wrap">
+                <button type="button" id="load-more-toys" class="load-more-btn">
+                    Load More Toys <span aria-hidden="true">↓</span>
+                </button>
+            </div>
+
+            <!-- EXTRA COLLECTION DISCOVERY -->
+            <section class="explore-toy-collections" aria-labelledby="explore-toy-heading">
+                <div class="collection-heading">
+                    <span class="section-tag">FIND YOUR FAVOURITE</span>
+                    <h2 id="explore-toy-heading">Explore More Collections</h2>
+                    <p>Browse traditional toys by the kind of craft you love.</p>
+                </div>
+                <div class="explore-collection-grid">
+                    <button type="button" class="explore-collection-card" data-category="wooden">
+                        <span class="explore-collection-icon">🪵</span>
+                        <span><strong>Wooden Toys</strong><small>Hand-shaped wooden creations</small></span>
+                        <span class="explore-collection-arrow">→</span>
+                    </button>
+                    <button type="button" class="explore-collection-card" data-category="dolls">
+                        <span class="explore-collection-icon">🎎</span>
+                        <span><strong>Dolls</strong><small>Traditional figures and dolls</small></span>
+                        <span class="explore-collection-arrow">→</span>
+                    </button>
+                    <button type="button" class="explore-collection-card" data-category="animals">
+                        <span class="explore-collection-icon">🐘</span>
+                        <span><strong>Animal Toys</strong><small>Colourful animal figures</small></span>
+                        <span class="explore-collection-arrow">→</span>
+                    </button>
+                    <button type="button" class="explore-collection-card" data-category="sets">
+                        <span class="explore-collection-icon">🎨</span>
+                        <span><strong>Traditional Sets</strong><small>Storytelling and display sets</small></span>
+                        <span class="explore-collection-arrow">→</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="related-toys-section" aria-labelledby="related-toys-heading">
+                <div class="collection-heading">
+                    <span class="section-tag">MORE TO DISCOVER</span>
+                    <h2 id="related-toys-heading">You May Also Like</h2>
+                    <p>Explore a few more handcrafted favourites from the collection.</p>
+                </div>
+                <div class="related-toys-grid" id="related-toys-grid"></div>
+            </section>
 
         </section>
 
