@@ -988,54 +988,73 @@ html {
 }
 
 
-/* ==================================
+/* =========================================
    HERITAGE FLIP CARDS
-================================== */
+========================================= */
 
+/* Card container */
 .craft-card-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    display: flex;
+    width: 100%;
+    gap: 25px;
     margin-top: 35px;
+    padding: 10px 5px 20px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
 }
 
-/* Main card */
+.craft-card-container::-webkit-scrollbar {
+    display: none;
+}
 
+/* Individual card */
 .flip-card {
+    flex: 0 0 calc((100% - 50px) / 3);
+    min-width: 0;
     height: 420px;
+
     perspective: 1000px;
     cursor: pointer;
+    scroll-snap-align: start;
 }
 
 /* Inner card */
-
 .flip-card-inner {
     position: relative;
     width: 100%;
     height: 100%;
+
     transition: transform 0.8s ease;
     transform-style: preserve-3d;
 }
 
-/* Flip on hover */
-
+/* Flip effect */
 .flip-card:hover .flip-card-inner {
     transform: rotateY(180deg);
 }
 
 /* Front and back common styles */
-
 .flip-card-front,
 .flip-card-back {
     position: absolute;
     width: 100%;
     height: 100%;
+
     border-radius: 15px;
     overflow: hidden;
+
     backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
 }
 
-/* Front side */
+/* =========================================
+   FRONT SIDE
+========================================= */
 
 .flip-card-front {
     background-color: #F5E8D2;
@@ -1045,18 +1064,24 @@ html {
 .flip-card-front img {
     width: 100%;
     height: 100%;
+
     object-fit: cover;
+    object-position: center;
+
+    display: block;
 }
 
 /* Image title overlay */
-
 .card-title {
     position: absolute;
     bottom: 0;
     left: 0;
+
     width: 100%;
     padding: 25px 18px;
+
     color: white;
+
     background: linear-gradient(
         transparent,
         rgba(30, 20, 12, 0.9)
@@ -1071,32 +1096,50 @@ html {
 
 .card-title p {
     font-size: 13px;
+    line-height: 1.5;
 }
 
-/* Back side */
+/* =========================================
+   BACK SIDE
+========================================= */
 
 .flip-card-back {
     background-color: #754B2C;
     color: #FFF8EA;
+
     padding: 25px;
+
     transform: rotateY(180deg);
+
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: flex-start;
+
     box-shadow: 0 5px 18px rgba(70, 45, 25, 0.15);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
 }
 
 .flip-card-back h3 {
     font-family: Georgia, serif;
     font-size: 23px;
+    line-height: 1.3;
+
     margin-bottom: 15px;
     color: #F6D9A8;
 }
 
 .flip-card-back p {
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 15px;
+    line-height: 1.7;
+
     margin-bottom: 10px;
+    text-align: left;
+
+    overflow-wrap: break-word;
 }
 
 .flip-card-back strong {
@@ -1104,133 +1147,53 @@ html {
 }
 
 /* YouTube link */
-
 .flip-card-back a {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+
     width: fit-content;
+    max-width: 100%;
+
     margin-top: 12px;
     padding: 10px 15px;
+
     border-radius: 5px;
     background-color: #F6D9A8;
     color: #4A2D1B;
+
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: bold;
+
+    box-sizing: border-box;
+    transition: background-color 0.3s ease;
 }
 
 .flip-card-back a:hover {
     background-color: white;
 }
 
-/* Tablet */
-
-@media (max-width: 900px) {
-    .craft-card-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Mobile */
-
-@media (max-width: 768px) {
-    .craft-card-container {
-        grid-template-columns: 1fr;
-        gap: 22px;
-        padding: 0 16px;
-        width:100%;
-        box-sizing: border-box;
-    }
-
-    .flip-card {
-        width: 100%;
-        height: 420px;
-    }
-
-    .flip-card-back{
-        padding: 18px;
-        overflow-y: auto;
-        box-sizing: border-box;
-    }
-    
-    .flip-card-back p{
-        font-size: 14px;
-        line-height: 1.4;
-        word-wrap: break-word;
-    }
-}
-
-
-/* HORIZONTAL CRAFT GALLERY */
-
-.craft-gallery {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    width: 100%;
-}
-
-.craft-card-container {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    gap: 25px;
-    overflow-x: auto;
-    padding: 10px 5px 20px;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
-
-    /* Hide default scrollbar */
-    scrollbar-width: none;
-}
-
-.craft-card-container::-webkit-scrollbar {
-    display: none;
-}
-
-.flip-card {
-    flex: 0 0 calc((100% - 50px) / 3);
-    scroll-snap-align: start;
-}
-
-.craft-gallery {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-.craft-card-container {
-    width: 100%;
-    display: flex;
-    gap: 25px;
-    overflow-x: auto;
-    padding: 10px 5px 20px;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-}
-
-.craft-card-container::-webkit-scrollbar {
-    display: none;
-}
-
-.flip-card {
-    flex: 0 0 calc((100% - 50px) / 3);
-    scroll-snap-align: start;
-}
+/* =========================================
+   EXPLORE MORE BUTTON
+========================================= */
 
 .explore-more-btn {
     align-self: flex-end;
+
     display: flex;
     align-items: center;
     gap: 12px;
+
     padding: 12px 5px;
+
     border: none;
     background: transparent;
+
     color: #754B2C;
     font-weight: bold;
     letter-spacing: 2px;
+
     cursor: pointer;
 }
 
@@ -1243,6 +1206,355 @@ html {
     transform: translateX(6px);
 }
 
-html{
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .flip-card {
+        flex: 0 0 calc((100% - 25px) / 2);
+        height: 420px;
+    }
+
+    .flip-card-back {
+        padding: 20px;
+    }
+
+    .flip-card-back h3 {
+        font-size: 21px;
+    }
+
+    .flip-card-back p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* Heritage section spacing */
+    .heritage-stories {
+        padding: 30px 4%;
+    }
+
+    .category-heading h2 {
+        font-size: 27px;
+    }
+
+    .category-heading > p:last-child {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* One card displayed at a time */
+    .craft-card-container {
+        display: flex;
+        flex-direction: row;
+
+        width: 100%;
+        gap: 15px;
+
+        padding: 10px 0 20px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .craft-card-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Full-width card */
+    .flip-card {
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 0;
+        height: 440px;
+
+        scroll-snap-align: start;
+    }
+
+    /* Complete image visibility */
+    .flip-card-front {
+        background-color: #F5E8D2;
+    }
+
+    .flip-card-front img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: contain;
+        object-position: center;
+
+        background-color: #F5E8D2;
+    }
+
+    /* Front title */
+    .card-title {
+        padding: 20px 15px;
+    }
+
+    .card-title h3 {
+        font-size: 21px;
+        line-height: 1.3;
+    }
+
+    .card-title p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* Back-side content */
+    .flip-card-back {
+        padding: 22px 18px;
+
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        text-align: left;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        box-sizing: border-box;
+    }
+
+    .flip-card-back h3 {
+        font-size: 21px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .flip-card-back p {
+        font-size: 13px;
+        line-height: 1.6;
+
+        margin-bottom: 10px;
+
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    .flip-card-back a {
+        font-size: 13px;
+        padding: 9px 13px;
+        margin-top: 8px;
+    }
+
+    /* Explore button */
+    .explore-more-btn {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* =========================================
+   VERY SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .flip-card {
+        height: 420px;
+    }
+
+    .flip-card-back {
+        padding: 18px 15px;
+    }
+
+    .flip-card-back h3 {
+        font-size: 19px;
+    }
+
+    .flip-card-back p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .card-title h3 {
+        font-size: 19px;
+    }
+}
+
+/* =========================================
+   TOUCH DEVICE SUPPORT
+========================================= */
+
+html {
     -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================
+   FLIP CARD SIZE AND CONTENT ADJUSTMENTS
+========================================= */
+
+/* Desktop */
+.flip-card {
+    height: 360px;
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Front-side title */
+.card-title {
+    padding: 22px 18px;
+}
+
+.card-title h3 {
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.card-title p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Back-side content */
+.flip-card-back {
+    padding: 24px 22px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    overflow-y: auto;
+}
+
+.flip-card-back h3 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.flip-card-back p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.flip-card-back a {
+    font-size: 15px;
+    padding: 10px 16px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .flip-card {
+        height: 370px;
+    }
+
+    .flip-card-back {
+        padding: 20px;
+    }
+
+    .flip-card-back h3 {
+        font-size: 22px;
+    }
+
+    .flip-card-back p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .craft-card-container {
+        gap: 12px;
+        padding: 10px 0 20px;
+    }
+
+    /* One card at a time */
+    .flip-card {
+        flex: 0 0 100%;
+        width: 100%;
+        height: 390px;
+    }
+
+    /* Image adjustment */
+    .flip-card-front img {
+        width: 100%;
+        height: 100%;
+        object-fit:cover;
+        object-position: center;
+        background: #F5E8D2;
+    }
+
+    /* Front title */
+    .card-title {
+        padding: 18px 15px;
+    }
+
+    .card-title h3 {
+        font-size: 23px;
+    }
+
+    .card-title p {
+        font-size: 14px;
+    }
+
+    /* Back text */
+    .flip-card-back {
+        padding: 22px 20px;
+        justify-content: flex-start;
+        overflow-y: auto;
+    }
+
+    .flip-card-back h3 {
+        font-size: 23px;
+        margin-bottom: 14px;
+    }
+
+    .flip-card-back p {
+        font-size: 15px;
+        line-height: 1.65;
+        margin-bottom: 11px;
+    }
+
+    .flip-card-back a {
+        font-size: 14px;
+        padding: 9px 13px;
+    }
+}
+
+/* Very small mobile */
+@media (max-width: 400px) {
+
+    .flip-card {
+        height: 370px;
+    }
+
+    .flip-card-back {
+        padding: 18px 16px;
+    }
+
+    .flip-card-back h3 {
+        font-size: 21px;
+    }
+
+    .flip-card-back p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
 }
