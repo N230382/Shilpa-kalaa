@@ -38,7 +38,7 @@
 
 .info-subtitle,
 .section-label {
-    color: #bd8250;
+    color: #F5C767;
     font-weight: bold;
     letter-spacing: 3px;
 }
@@ -241,8 +241,8 @@
 
 .info-page .footer {
     text-align: center;
-    padding: 25px;
-    background: #3e3025;
+    padding: 15px;
+    background: #8d5632;
     color: white;
 }
 
@@ -293,7 +293,7 @@
 .info-page:not(.contact-page) .info-hero {
     background:
         linear-gradient(
-            rgba(65, 38, 22, 0.45),
+            rgba(170, 80, 28, 0.45),
             rgba(65, 38, 22, 0.65)
         ),
         url("images/contact-about-img.jpg");
@@ -318,6 +318,7 @@
 
 /* CONTACT PAGE - Footer Background */
 .contact-page .footer {
-    background: #75452f;
+    background: #8d5632;
+    padding: 15px;
     color: #fff8ef;
 }
