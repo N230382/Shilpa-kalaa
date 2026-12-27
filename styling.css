@@ -17,7 +17,7 @@ body {
 
 .header {
     width: 100%;
-    height: 180px;
+    height: 110px;
     background-color: #FBF3DF;
 
     display: grid;
@@ -42,8 +42,8 @@ body {
 }
 
 .header-logo img {
-    width: 285px;
-    height: 160px;
+    width: 350px;
+    height: 100px;
     object-fit: contain;
     display: block;
 }
@@ -167,7 +167,7 @@ body {
 
 .hero {
     width: 100%;
-    min-height: 650px;
+    min-height: 550px;
 
     background:
         linear-gradient(
@@ -1134,14 +1134,30 @@ html {
 
 /* Mobile */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .craft-card-container {
         grid-template-columns: 1fr;
         gap: 22px;
+        padding: 0 16px;
+        width:100%;
+        box-sizing: border-box;
     }
 
     .flip-card {
-        height: 400px;
+        width: 100%;
+        height: 420px;
+    }
+
+    .flip-card-back{
+        padding: 18px;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+    
+    .flip-card-back p{
+        font-size: 14px;
+        line-height: 1.4;
+        word-wrap: break-word;
     }
 }
 
@@ -1225,4 +1241,8 @@ html {
 
 .explore-more-btn:hover .explore-arrow {
     transform: translateX(6px);
+}
+
+html{
+    -webkit-tap-highlight-color: transparent;
 }
